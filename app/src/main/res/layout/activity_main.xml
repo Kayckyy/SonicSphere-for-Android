@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:background="#FF1E1E1E"
+    android:gravity="center">
+
+    <!-- Título do App -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="SonicSphere - 3D Audio for Headphones"
+        android:textSize="24sp"
+        android:textColor="#FFFFFFFF"
+        android:layout_marginBottom="48dp"
+        android:textStyle="bold" />
+
+    <!-- Switch para Áudio 3D -->
+    <Switch
+        android:id="@+id/switch3d"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Áudio 3D"
+        android:textSize="18sp"
+        android:textColor="#FFFFFFFF"
+        android:layout_marginBottom="48dp"
+        android:checked="true" />
+
+    <!-- Controle de Intensidade do 3D -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:layout_marginBottom="32dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Intensidade do 3D"
+            android:textSize="16sp"
+            android:textColor="#FFFFFFFF"
+            android:layout_marginBottom="12dp" />
+
+        <SeekBar
+            android:id="@+id/seekIntensidade"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:max="100"
+            android:progress="50" />
+
+        <TextView
+            android:id="@+id/txtIntensidade"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="50%"
+            android:textSize="14sp"
+            android:textColor="#FFBBBBBB"
+            android:gravity="center" />
+
+    </LinearLayout>
+
+    <!-- Controle de Volume -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Volume - Gain Boost"
+            android:textSize="16sp"
+            android:textColor="#FFFFFFFF"
+            android:layout_marginBottom="12dp" />
+
+        <SeekBar
+            android:id="@+id/seekVolume"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:max="100"
+            android:progress="30" />
+
+        <TextView
+            android:id="@+id/txtVolume"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="30%"
+            android:textSize="14sp"
+            android:textColor="#FFBBBBBB"
+            android:gravity="center" />
+
+    </LinearLayout>
+
+</LinearLayout>
