@@ -19,5 +19,11 @@
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
         </activity>
+
+        <activity
+            android:name=".AudioTestActivity"
+            android:label="Teste de Áudio 3D"
+            android:exported="false" />
+
     </application>
 </manifest>

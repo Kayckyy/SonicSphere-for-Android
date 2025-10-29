@@ -91,6 +91,15 @@
             android:textColor="#FFBBBBBB"
             android:gravity="center" />
 
+
+
     </LinearLayout>
+
+    <Button
+        android:id="@+id/btnTestScreen"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Abrir Tela de Teste"
+        android:layout_marginTop="16dp" />
 
 </LinearLayout>
